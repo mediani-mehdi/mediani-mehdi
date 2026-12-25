@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=El%20Mehdi%20Mediani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Engineer%20%C2%B7%20Java%20%2F%20Spring%20Boot%20%C2%B7%20Angular&descAlignY=60&descSize=16" alt="El Mehdi Mediani" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&animation=fadeIn&text=El%20Mehdi%20Mediani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Engineer%20%C2%B7%20Java%20%2F%20Spring%20Boot%20%C2%B7%20Angular&descAlignY=60&descSize=16" alt="El Mehdi Mediani" width="100%"/>
 </p>
 
 <p align="center">
@@ -12,19 +12,14 @@
   <a href="mailto:mediani.mehdi.dev@gmail.com"><img src="https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Casablanca,%20Morocco-1e293b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
   <img src="https://img.shields.io/badge/Open%20to%20work-16a34a?style=for-the-badge" alt="Open to work"/>
+  <img src="https://komarev.com/ghpvc/?username=mediani-mehdi&style=for-the-badge&color=2563eb&label=Profile%20views" alt="Profile views"/>
 </p>
 
 ---
 
 ### About
 
-I'm a software engineer (State Engineering Degree in Software Engineering, IGA) who builds end-to-end web apps with **Java / Spring Boot** on the back and **Angular** on the front.
-
-- ⚡ Cut API response times from **200 ms to 120 ms** with Redis caching and MySQL indexing at Skills&Smart
-- 🧩 Shipped full stack features (Spring Boot + Angular) in an Agile/Scrum team at Ilem Group
-- 🔐 Comfortable with Spring Security, JWT and role-based access
-- 🤖 Currently building **HR Stream**, an AI-powered applicant tracking system
-- 🌍 Arabic · French · English
+Software engineer building end-to-end web apps with **Java / Spring Boot** on the back and **Angular** on the front, with a soft spot for AI-powered products.
 
 ---
 
@@ -99,6 +94,27 @@ I'm a software engineer (State Engineering Degree in Software Engineering, IGA) 
 
 ---
 
+### GitHub activity
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer" width="100%" alt=""/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mediani-mehdi&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0d1117&title_color=2563eb&icon_color=2563eb&text_color=c9d1d9&ring_color=2563eb&hide_border=true&border_radius=12" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=mediani-mehdi&layout=compact&langs_count=8&bg_color=0d1117&title_color=2563eb&icon_color=2563eb&text_color=c9d1d9&ring_color=2563eb&hide_border=true&border_radius=12" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mediani-mehdi&background=0d1117&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d&hide_border=true&border_radius=12" alt="Contribution streak"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mediani-mehdi/mediani-mehdi/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mediani-mehdi/mediani-mehdi/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/mediani-mehdi/mediani-mehdi/output/github-snake-dark.svg" alt="Contribution snake animation"/>
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer&animation=twinkling" width="100%" alt=""/>
 </p>
